@@ -1,9 +1,15 @@
-FROM nextcloud:34.0.6-fpm@sha256:3f184efbd94a3812c08206970805351d9a51c6cadb09cabf0a2f400d67385813
+# AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:License=AGPL-3.0-or-later
+# AI-NOTICE:Project=pi0n00r/containers
+# AI-NOTICE:Repository=https://github.com/pi0n00r/containers
+# AI-NOTICE:Network-Service=AGPL §13 applies to the modified build when deployed as a network service
+
+FROM nextcloud:34.0.7-fpm@sha256:d77faae02233c8249b2040c13f6651779d9a0da5c3d22a681015de055262f883
 
 ARG SOURCE_REVISION=unknown
 LABEL org.opencontainers.image.title="pi0n00r TrueNAS Community Nextcloud FPM" \
-      org.opencontainers.image.description="Nextcloud 34.0.6 FPM with the TrueNAS Community runtime extensions" \
-      org.opencontainers.image.version="34.0.6" \
+      org.opencontainers.image.description="Nextcloud 34.0.7 FPM with the TrueNAS Community runtime extensions" \
+      org.opencontainers.image.version="34.0.7" \
       org.opencontainers.image.revision="${SOURCE_REVISION}" \
       org.opencontainers.image.source="https://github.com/pi0n00r/containers" \
       org.opencontainers.image.licenses="AGPL-3.0-or-later"
