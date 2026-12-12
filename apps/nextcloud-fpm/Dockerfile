@@ -1,8 +1,7 @@
 # AI-NOTICE:Schema-Version=0.1
-# AI-NOTICE:License=AGPL-3.0-or-later
-# AI-NOTICE:Project=pi0n00r/containers
-# AI-NOTICE:Repository=https://github.com/pi0n00r/containers
-# AI-NOTICE:Network-Service=AGPL §13 applies to the modified build when deployed as a network service
+# AI-NOTICE:License=NOASSERTION
+# AI-NOTICE:Project=pi0n00r/truenas-containers
+# AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-containers
 
 FROM nextcloud:34.0.7-fpm@sha256:d77faae02233c8249b2040c13f6651779d9a0da5c3d22a681015de055262f883
 
@@ -11,8 +10,7 @@ LABEL org.opencontainers.image.title="pi0n00r TrueNAS Community Nextcloud FPM" \
       org.opencontainers.image.description="Nextcloud 34.0.7 FPM with the TrueNAS Community runtime extensions" \
       org.opencontainers.image.version="34.0.7" \
       org.opencontainers.image.revision="${SOURCE_REVISION}" \
-      org.opencontainers.image.source="https://github.com/pi0n00r/containers" \
-      org.opencontainers.image.licenses="AGPL-3.0-or-later"
+      org.opencontainers.image.source="https://github.com/pi0n00r/truenas-containers"
 
 # Add SURY PHP repository to get c-client library (libc-client2007e-dev)
 # The c-client library is no longer available in Debian Trixie
